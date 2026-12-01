@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a5cff">
+<title>Zain Ul Abideen — Software QA Engineer · Manual &amp; Automation, AI &amp; FinTech</title>
+<meta name="description" content="ISTQB-certified Software QA Engineer (CT-GenAI, CTAL-TA, CTFL) with 4+ years of manual and automated QA experience, including 2+ years in FinTech and regulated UK banking, functional/regression/UAT testing, BDD automation in Cucumber with Java, Playwright UI testing, AI-assisted QA, Postman REST APIs and SQL data validation.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='%23fff' stroke='%230a5cff' stroke-width='6'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zain Ul Abideen — Software QA Engineer · Manual &amp; Automation, AI &amp; FinTech">
+<meta property="og:description" content="ISTQB-certified Software QA Engineer (CT-GenAI, CTAL-TA, CTFL) with 4+ years in manual &amp; automated QA, FinTech, BDD/Playwright, SQL/API validation and AI-assisted testing.">
+<meta property="og:image" content="https://zainulabideen699.github.io/photo.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* IDEA: a metro map of a release: AI, automation and FinTech lines meeting at Release. Sections are stations on one vertical line. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#0b0b0c,#f1f3f6);--soft:light-dark(#4a4f57,#a9b0bb);
+--line:light-dark(#e7e9ee,#232832);--card:light-dark(#f6f7f9,#161a22);
+--red:#e6261f;--blue:#0a5cff;--amber:#ffb400;--amber-ink:light-dark(#9a6700,#ffb400);--green:#00a05a;--hh:60px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:calc(var(--hh) + 12px);scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:inherit}
+.skip{position:absolute;left:-999px;top:8px;background:var(--blue);color:#fff;padding:10px 14px;border-radius:8px;z-index:9}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;height:var(--hh);padding:0 max(5vw,16px)}
+.brand{font-weight:800;text-decoration:none;display:flex;gap:10px;align-items:center;white-space:nowrap}
+.brand i{width:14px;height:14px;border-radius:50%;border:4px solid var(--blue);display:inline-block}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{text-decoration:none;padding:8px 12px;border-radius:999px;font-weight:500;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+nav a:hover{background:var(--card)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,4vw,56px);align-items:center}
+h1{font-size:clamp(36px,5vw,52px);line-height:1.05;font-weight:800;margin:0 0 16px;text-wrap:balance;letter-spacing:-.01em}
+.role{font-size:clamp(19px,2.3vw,23px);font-weight:700;color:var(--blue);margin:-6px 0 16px;line-height:1.3}
+h2{font-size:clamp(28px,3.4vw,36px);line-height:1.1;font-weight:800;margin:0 0 12px;text-wrap:balance}
+h3{font-size:19px;margin:0 0 6px;font-weight:800}
+.me{display:block;width:clamp(110px,14vw,150px);aspect-ratio:1;object-fit:cover;border-radius:50%;border:8px solid var(--blue);box-shadow:0 0 0 6px var(--bg),0 0 0 9px var(--green);margin:0 0 24px}
+.lede{font-size:18px;color:var(--soft);max-width:40em;margin:0 0 24px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}
+.tags li{border:2px solid var(--line);border-radius:999px;padding:4px 12px;font-weight:600;font-size:14px}
+.tags li.on{border-color:var(--green);color:var(--green)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;font:600 16px Figtree,sans-serif;text-decoration:none;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.mail{font-weight:600;color:var(--soft);font-size:15px;overflow-wrap:anywhere}
+.map{width:100%;height:auto;display:block}
+.map text{font:600 18px Figtree,sans-serif;fill:var(--ink)}
+.map .sub{font-weight:500;font-size:14px;fill:var(--soft)}
+.map .lbl{font-weight:600;font-size:15px;fill:var(--ink)}
+.map .st{fill:var(--bg);stroke:var(--ink);stroke-width:6}
+.map .ix{fill:var(--bg);stroke:var(--ink);stroke-width:7}
+.route{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.8s ease-out .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.route{animation:none;stroke-dashoffset:0}}
+.stations{position:relative}
+.stop{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 20px;position:relative}
+.stop::before{content:"";position:absolute;left:22px;top:0;bottom:0;width:12px;background:var(--blue)}
+.stop:first-child::before{top:30px}.stop:last-child::before{bottom:auto;height:30px}
+.dot{position:relative;z-index:1;width:56px;height:56px;margin-top:6px;border-radius:50%;background:var(--bg);border:8px solid var(--ink)}
+.stop>div{padding-bottom:clamp(36px,5vw,64px)}
+.kicker{color:var(--soft);font-weight:600;margin:0 0 6px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:20px}
+.card{background:var(--card);border-radius:14px;padding:18px 20px}
+.card p{margin:0;color:var(--soft)}
+a.card{display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;border:2px solid transparent;transition:border-color .15s,transform .15s}
+a.card:hover{border-color:var(--blue);transform:translateY(-2px)}
+article.card.multi{display:flex;flex-direction:column;justify-content:space-between;border:2px solid transparent;transition:border-color .15s,transform .15s}
+article.card.multi:hover{border-color:var(--blue);transform:translateY(-2px)}
+.plinks{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.plinks .plink{margin-top:0;text-decoration:none}
+.plinks .plink:hover{text-decoration:underline}
+.plink{display:inline-flex;align-items:center;gap:4px;margin-top:12px;font-size:14px;font-weight:600;color:var(--blue)}
+.plink.off{color:var(--soft);font-weight:500}
+.theme-btn{flex-shrink:0;min-width:44px;min-height:44px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:600 16px Figtree,sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.theme-btn:hover{background:var(--card)}
+.chip{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;margin-top:20px}
+.stat{background:var(--card);border-radius:14px;padding:16px 18px;border-top:6px solid var(--blue)}
+.stat:nth-child(2){border-color:var(--green)}.stat:nth-child(3){border-color:var(--amber)}.stat:nth-child(4){border-color:var(--red)}
+.stat b{display:block;font-size:30px;line-height:1.1;font-weight:800}
+.stat span{color:var(--soft);font-size:14px}
+.job{background:var(--card);border-radius:14px;padding:20px 22px;margin-top:18px}
+.job header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline}
+.when{color:var(--soft);font-weight:600;white-space:nowrap}
+.job ul{margin:12px 0 0;padding-left:20px}.job li{margin:4px 0}
+.note{font-size:14px;color:var(--soft);margin:2px 0 0}
+.note a{text-decoration:underline;text-underline-offset:2px}
+.note a:hover{color:var(--blue)}
+.feat{background:var(--card);border-radius:18px;padding:clamp(18px,3vw,28px);border:3px solid var(--blue);margin-top:18px}
+.badge{display:inline-block;background:var(--blue);color:#fff;border-radius:999px;font-weight:800;font-size:13px;padding:3px 12px;letter-spacing:.04em}
+.line{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:18px 0 0;padding:0;list-style:none}
+.line li{background:var(--bg);border:2px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
+.line li.gate{border-color:var(--amber);color:var(--amber-ink)}
+.feat ul.pts{padding-left:20px;margin:18px 0}
+.feat ul.pts li{margin:4px 0}
+.subhead{margin:32px 0 0;font-size:22px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;padding:0;list-style:none}
+.tools li{display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:12px;background:var(--card);font-weight:600}
+.tools small{color:var(--soft);font-weight:500;font-size:14px}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin:20px 0 0;padding:0;list-style:none}
+.flow li{border-top:6px solid var(--blue);padding:12px 2px 0}
+.flow li:nth-child(2){border-color:var(--green)}.flow li:nth-child(3){border-color:var(--amber)}.flow li:nth-child(4){border-color:var(--red)}.flow li:nth-child(5){border-color:var(--green)}
+.flow b{display:block;font-size:17px}.flow span{color:var(--soft);font-size:15px}
+.contact{background:var(--blue);color:#fff}
+.contact h2{color:#fff}.contact p{color:#e3ebff;max-width:36em}
+.contact .btn{border-color:#fff;color:#fff}.contact .btn.pri{background:#fff;color:#0a3fb0}.contact .mail{color:#fff}
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--soft)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.show{opacity:1}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.stop{grid-template-columns:36px minmax(0,1fr);gap:0 14px}.stop::before{left:13px;width:10px}.dot{width:36px;height:36px;border-width:6px}.brand span{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><i></i><span>Zain Ul Abideen</span></a>
+  <nav aria-label="Sections">
+    <a href="#test">What I test</a><a href="#projects">Projects</a><a href="#career">Career</a><a href="#tools">Toolbox</a><a href="#edu">Credentials</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="theme-btn" type="button" id="theme-toggle" aria-label="Toggle light or dark theme" title="Toggle theme">◐</button>
+</div></header>
+
+<main id="main">
+<section class="band hero" id="top"><div class="wrap">
+  <div>
+    <img class="me" src="photo.jpg" width="150" height="150" alt="Portrait of Zain Ul Abideen">
+    <h1>Zain Ul Abideen</h1>
+    <p class="role">Software QA Engineer · Manual &amp; Automation · FinTech &amp; AI Testing</p>
+    <p class="lede">ISTQB-certified Software QA Engineer (CT-GenAI, CTAL-TA, CTFL) with 4+ years of manual and automated QA experience — including 2+ years in FinTech and regulated UK banking (KYB/KYC, contracts, payment plans, restructuring). Hands-on with Cucumber/Java BDD, Playwright, AI-assisted testing, Postman REST APIs and Oracle SQL across energy, e-commerce and ERP.</p>
+    <ul class="tags">
+      <li class="on">ISTQB CT-GenAI · CTAL-TA · CTFL</li>
+      <li>Manual &amp; Automation QA · FinTech · AI</li>
+      <li>Lahore, Pakistan · UTC+5</li>
+    </ul>
+    <div class="cta">
+      <a class="btn pri" href="mailto:zainm1507@gmail.com">Email me</a>
+      <a class="btn" href="Zain_Ul_Abideen_CV.pdf" download="Zain_Ul_Abideen_CV.pdf">Download CV ↓</a>
+      <button class="btn" type="button" id="copy">Copy email</button>
+      <a class="btn" href="https://linkedin.com/in/zainabideen97" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="https://github.com/Zainulabideen699" target="_blank" rel="noopener">GitHub ↗</a>
+      <span class="mail">zainm1507@gmail.com</span>
+    </div>
+  </div>
+  <svg class="map" viewBox="0 0 720 625" role="img" aria-labelledby="mapt">
+    <title id="mapt">Route map with four lines meeting at Release. Manual and Functional QA: Requirement and impact, Functional and regression, Smoke sanity and edge cases, Cross-browser and responsive, UAT and defect lifecycle. Automation and CI/CD: Shift-left Gherkin, Cucumber plus Java BDD, Playwright TypeScript, Postman REST APIs, Azure DevOps and GitHub Actions. AI-Assisted Testing: Prompt engineering, AI-drafted Gherkin and tests, 6-Agent RCA and repair, 4 HITL approval gates, Output and safety checks. FinTech and Regulated QA: KYB and KYC onboarding, Contracts and broker rules, Payment schedules, Restructuring and settlement, Oracle SQL postings.</title>
+    <path class="route" pathLength="1" d="M665 80 V585" stroke="var(--ink)" stroke-width="18" stroke-linecap="round" fill="none"/>
+
+    <path class="route" pathLength="1" d="M85 80 H665" stroke="var(--green)" stroke-width="18" stroke-linecap="round" fill="none"/>
+    <text x="72" y="44" style="font-weight:800;font-size:19px">Manual &amp; Functional QA</text>
+    <text x="306" y="44" class="sub">Requirement Analysis · Regression · UAT</text>
+    <circle class="st" cx="85" cy="80" r="12"/>
+    <text class="lbl" x="85" y="114" text-anchor="middle"><tspan x="85" dy="0">Requirement</tspan><tspan x="85" dy="17">&amp; impact</tspan></text>
+    <circle class="st" cx="210" cy="80" r="12"/>
+    <text class="lbl" x="210" y="114" text-anchor="middle"><tspan x="210" dy="0">Functional &amp;</tspan><tspan x="210" dy="17">regression</tspan></text>
+    <circle class="st" cx="335" cy="80" r="12"/>
+    <text class="lbl" x="335" y="114" text-anchor="middle"><tspan x="335" dy="0">Smoke, sanity</tspan><tspan x="335" dy="17">&amp; edge cases</tspan></text>
+    <circle class="st" cx="460" cy="80" r="12"/>
+    <text class="lbl" x="460" y="114" text-anchor="middle"><tspan x="460" dy="0">Cross-browser</tspan><tspan x="460" dy="17">&amp; responsive</tspan></text>
+    <circle class="st" cx="585" cy="80" r="12"/>
+    <text class="lbl" x="585" y="114" text-anchor="middle"><tspan x="585" dy="0">UAT &amp; defect</tspan><tspan x="585" dy="17">lifecycle</tspan></text>
+
+    <path class="route" pathLength="1" d="M85 220 H665" stroke="var(--blue)" stroke-width="18" stroke-linecap="round" fill="none"/>
+    <text x="72" y="184" style="font-weight:800;font-size:19px">Automation &amp; CI/CD</text>
+    <text x="274" y="184" class="sub">300+ BDD Workflows · Playwright · PR Gates</text>
+    <circle class="st" cx="85" cy="220" r="12"/>
+    <text class="lbl" x="85" y="254" text-anchor="middle"><tspan x="85" dy="0">Shift-left</tspan><tspan x="85" dy="17">Gherkin</tspan></text>
+    <circle class="st" cx="210" cy="220" r="12"/>
+    <text class="lbl" x="210" y="254" text-anchor="middle"><tspan x="210" dy="0">Cucumber</tspan><tspan x="210" dy="17">+ Java BDD</tspan></text>
+    <circle class="st" cx="335" cy="220" r="12"/>
+    <text class="lbl" x="335" y="254" text-anchor="middle"><tspan x="335" dy="0">Playwright</tspan><tspan x="335" dy="17">TypeScript</tspan></text>
+    <circle class="st" cx="460" cy="220" r="12"/>
+    <text class="lbl" x="460" y="254" text-anchor="middle"><tspan x="460" dy="0">Postman</tspan><tspan x="460" dy="17">REST APIs</tspan></text>
+    <circle class="st" cx="585" cy="220" r="12"/>
+    <text class="lbl" x="585" y="254" text-anchor="middle"><tspan x="585" dy="0">Azure DevOps</tspan><tspan x="585" dy="17">&amp; GH Actions</tspan></text>
+
+    <path class="route" pathLength="1" d="M85 360 H665" stroke="var(--amber)" stroke-width="18" stroke-linecap="round" fill="none"/>
+    <text x="72" y="324" style="font-weight:800;font-size:19px">AI-Assisted Testing</text>
+    <text x="274" y="324" class="sub">ISTQB CT-GenAI · 6-Agent Pipeline</text>
+    <circle class="st" cx="85" cy="360" r="12"/>
+    <text class="lbl" x="85" y="394" text-anchor="middle"><tspan x="85" dy="0">Prompt</tspan><tspan x="85" dy="17">engineering</tspan></text>
+    <circle class="st" cx="210" cy="360" r="12"/>
+    <text class="lbl" x="210" y="394" text-anchor="middle"><tspan x="210" dy="0">AI-drafted</tspan><tspan x="210" dy="17">Gherkin &amp; tests</tspan></text>
+    <circle class="st" cx="335" cy="360" r="12"/>
+    <text class="lbl" x="335" y="394" text-anchor="middle"><tspan x="335" dy="0">6-Agent RCA</tspan><tspan x="335" dy="17">&amp; repair</tspan></text>
+    <circle class="st" cx="460" cy="360" r="12"/>
+    <text class="lbl" x="460" y="394" text-anchor="middle"><tspan x="460" dy="0">4 HITL</tspan><tspan x="460" dy="17">approval gates</tspan></text>
+    <circle class="st" cx="585" cy="360" r="12"/>
+    <text class="lbl" x="585" y="394" text-anchor="middle"><tspan x="585" dy="0">Output &amp;</tspan><tspan x="585" dy="17">safety checks</tspan></text>
+
+    <path class="route" pathLength="1" d="M85 500 H665" stroke="var(--red)" stroke-width="18" stroke-linecap="round" fill="none"/>
+    <text x="72" y="464" style="font-weight:800;font-size:19px">FinTech &amp; Regulated QA</text>
+    <text x="312" y="464" class="sub">Allica Bank UK · 20 Releases · 0 Rollbacks</text>
+    <circle class="st" cx="85" cy="500" r="12"/>
+    <text class="lbl" x="85" y="534" text-anchor="middle"><tspan x="85" dy="0">KYB / KYC</tspan><tspan x="85" dy="17">onboarding</tspan></text>
+    <circle class="st" cx="210" cy="500" r="12"/>
+    <text class="lbl" x="210" y="534" text-anchor="middle"><tspan x="210" dy="0">Contracts &amp;</tspan><tspan x="210" dy="17">broker rules</tspan></text>
+    <circle class="st" cx="335" cy="500" r="12"/>
+    <text class="lbl" x="335" y="534" text-anchor="middle"><tspan x="335" dy="0">Payment</tspan><tspan x="335" dy="17">schedules</tspan></text>
+    <circle class="st" cx="460" cy="500" r="12"/>
+    <text class="lbl" x="460" y="534" text-anchor="middle"><tspan x="460" dy="0">Restructuring</tspan><tspan x="460" dy="17">&amp; settlement</tspan></text>
+    <circle class="st" cx="585" cy="500" r="12"/>
+    <text class="lbl" x="585" y="534" text-anchor="middle"><tspan x="585" dy="0">Oracle SQL</tspan><tspan x="585" dy="17">postings</tspan></text>
+
+    <circle class="ix" cx="665" cy="80" r="14"/>
+    <circle class="ix" cx="665" cy="220" r="14"/>
+    <circle class="ix" cx="665" cy="360" r="14"/>
+    <circle class="ix" cx="665" cy="500" r="14"/>
+    <circle cx="665" cy="585" r="17" fill="var(--green)" stroke="var(--ink)" stroke-width="6"/>
+    <text x="634" y="592" text-anchor="end" style="font-size:20px;font-weight:800">Release</text>
+  </svg>
+</div></section>
+
+<div class="band"><div class="wrap stations">
+
+  <section class="stop" id="test"><span class="dot" aria-hidden="true"></span><div>
+    <p class="kicker">Station 1</p>
+    <h2>What I test</h2>
+    <p>End-to-end manual testing (functional, regression, smoke, sanity, integration, UAT, cross-browser &amp; usability), BDD and UI automation, API/SQL data validation and defect management across FinTech, energy, e-commerce and ERP platforms.</p>
+    <div class="grid">
+      <article class="card"><h3><span class="chip" style="background:var(--red)"></span>FinTech &amp; regulated UK banking</h3><p>KYB/KYC onboarding, contracts, payment plans, restructuring, commission and accounting postings on Netsol Financial Suite.</p></article>
+      <article class="card"><h3><span class="chip" style="background:var(--green)"></span>Manual, regression &amp; UAT testing</h3><p>Functional, smoke, sanity, integration, cross-browser, responsive, usability and shift-left testing, plus requirement analysis, defect lifecycle and UAT sign-off.</p></article>
+      <article class="card"><h3><span class="chip" style="background:var(--blue)"></span>BDD &amp; UI automation</h3><p>300+ Cucumber + Java workflows, Playwright UI cases, shift-left Gherkin design and Azure DevOps / GitHub Actions PR gates.</p></article>
+      <article class="card"><h3><span class="chip" style="background:var(--amber)"></span>AI-assisted QA (ISTQB CT-GenAI)</h3><p>Copilot, Claude, ChatGPT and multi-agent pipelines for test design, authoring, RCA and repair proposals — with strict human review.</p></article>
+      <article class="card"><h3><span class="chip" style="background:var(--green)"></span>API &amp; SQL data validation</h3><p>Postman REST API testing and Oracle / SQL Server queries proving interest, billing, metering and accounting accuracy end to end.</p></article>
+      <article class="card"><h3><span class="chip" style="background:var(--blue)"></span>Energy, e-commerce &amp; ERP domains</h3><p>UK electricity/gas smart-metering and billing, B2B/B2C retail order journeys, inventory, and role-based enterprise UAT.</p></article>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>24h → 6h</b><span>manual regression time</span></div>
+      <div class="stat"><b>300+</b><span>workflows automated in BDD</span></div>
+      <div class="stat"><b>450+</b><span>defects across 20 releases</span></div>
+      <div class="stat"><b>0</b><span>rollbacks in the last 6 releases</span></div>
+    </div>
+  </div></section>
+
+  <section class="stop" id="projects"><span class="dot" aria-hidden="true"></span><div>
+    <p class="kicker">Station 2</p>
+    <h2>Projects</h2>
+    <article class="feat">
+      <span class="badge">AI LEVEL-3 CAPSTONE</span>
+      <h3 style="font-size:24px;margin:12px 0 6px">AI-assisted QA pipeline: 6 agents, 4 human approvals</h3>
+      <p style="margin:0;color:var(--soft)">Production-style Playwright + TypeScript UI and REST API automation framework for automationexercise.com, featuring a 6-agent AI quality pipeline, 4 mandatory Human-in-the-Loop approval gates, deterministic 8-category RCA and GitHub Actions CI reporting.</p>
+      <ol class="line" aria-label="Pipeline steps">
+        <li>Test design</li><li class="gate">Gate 1</li><li>Authoring</li><li class="gate">Gate 2</li><li>Execution</li><li>Root cause</li><li>Repair proposal</li><li class="gate">Gate 3</li><li>Quality report</li><li class="gate">Gate 4 · release sign-off</li>
+      </ol>
+      <div class="stats">
+        <div class="stat"><b>105/105</b><span>tests passing (33 live, 72 unit)</span></div>
+        <div class="stat"><b>100%</b><span>P0 scenario coverage</span></div>
+        <div class="stat"><b>2/2</b><span>injected faults diagnosed</span></div>
+        <div class="stat"><b>3/3</b><span>stable smoke runs in a row</span></div>
+      </div>
+      <ul class="pts">
+        <li>Page Object Model, custom fixtures, and a disposable user created and removed per test.</li>
+        <li>UI, REST API and cross-layer tests, with 8 negative and edge cases.</li>
+        <li>An 8-category root-cause classifier with a no-AI fallback. The repair agent only proposes fixes and never weakens an assertion.</li>
+        <li>GitHub Actions run daily at 05:00 PKT and on every pull request, posting failure details to the run summary.</li>
+        <li>Secrets are redacted and untrusted page text is guarded against prompt injection.</li>
+      </ul>
+      <ul class="tags" style="margin:0 0 18px"><li>Playwright</li><li>TypeScript</li><li>GitHub Actions</li><li>REST API</li><li>Claude · Gemini · OpenAI</li></ul>
+      <div class="cta">
+        <a class="btn pri" href="https://github.com/Zainulabideen699/qa-ai-level3-capstone" target="_blank" rel="noopener">View code on GitHub ↗</a>
+        <a class="btn" href="https://github.com/Zainulabideen699/qa-ai-level3-capstone/actions" target="_blank" rel="noopener">CI runs ↗</a>
+        <a class="btn" href="https://automationexercise.com" target="_blank" rel="noopener">SUT: automationexercise.com ↗</a>
+      </div>
+    </article>
+
+    <h3 class="subhead">Production &amp; client projects</h3>
+    <div class="grid">
+      <a class="card" href="https://www.allica.bank/" target="_blank" rel="noopener">
+        <div>
+          <h3><span class="chip" style="background:var(--red)"></span>Allica Bank UK</h3>
+          <p>UK-regulated asset-finance platform on Netsol Financial Suite (KYB/KYC, contracts, payment plans, restructuring across 20 releases; 450+ defects raised, 0 rollbacks in last 6).</p>
+        </div>
+        <span class="plink">allica.bank ↗</span>
+      </a>
+      <a class="card" href="https://www.flui.co.uk/" target="_blank" rel="noopener">
+        <div>
+          <h3><span class="chip" style="background:var(--blue)"></span>FLUI Technologies</h3>
+          <p>UK electricity, gas and smart-metering platform. 300+ Cucumber Java BDD workflows and Playwright UI cases on Azure DevOps CI/CD (regression cut from 24h to 6h).</p>
+        </div>
+        <span class="plink">flui.co.uk ↗</span>
+      </a>
+      <a class="card" href="https://www.wholesaleshopping.co.uk/" target="_blank" rel="noopener">
+        <div>
+          <h3><span class="chip" style="background:var(--green)"></span>Wholesale Shopping</h3>
+          <p>UK B2B clothing wholesale platform. Validated bulk order journeys, inventory workflows, backup/restore and cross-browser responsiveness.</p>
+        </div>
+        <span class="plink">wholesaleshopping.co.uk ↗</span>
+      </a>
+      <article class="card multi">
+        <div>
+          <h3><span class="chip" style="background:var(--green)"></span>Europa Fashions &amp; Love My Fashions</h3>
+          <p>UK wholesale and B2C fashion storefronts (same parent group). Validated checkout, catalog, inventory sync, usability and cross-browser responsive views.</p>
+        </div>
+        <div class="plinks">
+          <a class="plink" href="https://www.europafashions.co.uk/" target="_blank" rel="noopener">europafashions.co.uk ↗</a>
+          <a class="plink" href="https://www.lovemyfashions.com/" target="_blank" rel="noopener">lovemyfashions.com ↗</a>
+        </div>
+      </article>
+      <a class="card" href="https://tea.texas.gov/" target="_blank" rel="noopener">
+        <div>
+          <h3><span class="chip" style="background:var(--amber)"></span>Appraisal · Texas Education Agency</h3>
+          <p>Enterprise appraisal application for Texas Education Agency. Analysed business documents, configured role-based forms and ran UAT with client users.</p>
+        </div>
+        <span class="plink">tea.texas.gov ↗</span>
+      </a>
+      <article class="card">
+        <div>
+          <h3><span class="chip" style="background:var(--amber)"></span>Jobee.pk / Jobee.io</h3>
+          <p>Recruitment and job portal web platform. Executed functional, usability, cross-browser and responsive QA cycles.</p>
+        </div>
+        <span class="plink off">Archived platform (domain offline)</span>
+      </article>
+    </div>
+  </div></section>
+
+  <section class="stop" id="career"><span class="dot" aria-hidden="true"></span><div>
+    <p class="kicker">Station 3</p>
+    <h2>Career</h2>
+    <p>4+ years in software quality assurance — including 2+ years in FinTech and regulated UK banking, plus UK energy, e-commerce and enterprise ERP delivery.</p>
+    <article class="job">
+      <header><h3>Software QA Analyst · Contour Software</h3><span class="when">Jun 2023 – present</span></header>
+      <p class="note"><a href="https://www.flui.co.uk/" target="_blank" rel="noopener">FLUI Technologies</a>, UK energy platform · Lahore</p>
+      <ul>
+        <li>Maintain Cucumber and Java BDD suites covering 300+ web workflows, cutting the manual regression pass from 24 hours to 6; UI cases in Playwright</li>
+        <li>Write Gherkin feature files with Product Owners before development starts, and run the suites on every pull request in Azure DevOps (81% pass rate)</li>
+        <li>Use Copilot, Claude and ChatGPT to draft feature files and scripts, reviewing all output; authoring effort down 60%</li>
+        <li>Postman API tests and Oracle SQL checks across metering and billing flows, across 4 releases per quarter</li>
+        <li>Mentor junior QA engineers on BDD scenario writing</li>
+      </ul>
+    </article>
+    <article class="job">
+      <header><h3>Senior Software QA Engineer · Netsol Technologies</h3><span class="when">Jan 2022 – May 2023</span></header>
+      <p class="note"><a href="https://www.allica.bank/" target="_blank" rel="noopener">Allica Bank UK</a>, asset finance on Netsol Financial Suite · Lahore</p>
+      <ul>
+        <li>Owned end-to-end testing of KYB/KYC, financial contracts, commission, restructuring, broker management and payment plans across 20 releases</li>
+        <li>Raised and verified 450+ defects; 6 consecutive releases shipped without a production rollback</li>
+        <li>Checked interest, commission, amortisation and accounting postings against Oracle SQL data</li>
+        <li>Acted as QA Lead for 6 sprints, coordinating a team of 7 QA engineers</li>
+        <li>Employee of the Month 2022</li>
+      </ul>
+    </article>
+    <article class="job">
+      <header><h3>Software QA Engineer · Nasksoft Technologies</h3><span class="when">Mar 2020 – Jan 2022</span></header>
+      <p class="note"><a href="https://www.wholesaleshopping.co.uk/" target="_blank" rel="noopener">Wholesale Shopping</a>, <a href="https://www.europafashions.co.uk/" target="_blank" rel="noopener">Europa Fashions</a>, <a href="https://www.lovemyfashions.com/" target="_blank" rel="noopener">Love My Fashions</a>, Appraisal (<a href="https://tea.texas.gov/" target="_blank" rel="noopener">Texas Education Agency</a>), Jobee · Lahore</p>
+      <ul>
+        <li>Designed, ran and maintained 280+ test cases covering functional, responsive, usability, cross-browser and basic performance testing</li>
+        <li>Validated order journeys, inventory and backup and restore processes, tracking each defect to closure</li>
+        <li>On Appraisal, ran UAT with client users and configured role-based forms</li>
+      </ul>
+    </article>
+  </div></section>
+
+  <section class="stop" id="how"><span class="dot" aria-hidden="true"></span><div>
+    <p class="kicker">Station 4</p>
+    <h2>How I work</h2>
+    <ol class="flow">
+      <li><b>Shift left</b><span>Review requirements, assess impact and write Gherkin scenarios before development begins.</span></li>
+      <li><b>Manual testing</b><span>Execute functional, regression, smoke, sanity, cross-browser, responsive and UAT cycles.</span></li>
+      <li><b>Automate</b><span>Turn stable regression flows into Cucumber BDD and Playwright suites on CI/CD PR gates.</span></li>
+      <li><b>Verify API &amp; SQL</b><span>Validate REST APIs in Postman and backend data directly in Oracle and SQL Server.</span></li>
+      <li><b>Release</b><span>Triage defects daily, report release risk clearly and support stakeholder sign-off.</span></li>
+    </ol>
+  </div></section>
+
+  <section class="stop" id="tools"><span class="dot" aria-hidden="true"></span><div>
+    <p class="kicker">Station 5</p>
+    <h2>Toolbox</h2>
+    <ul class="tools">
+      <li>Cucumber · Gherkin <small>BDD</small></li>
+      <li>Playwright <small>UI automation</small></li>
+      <li>Java · TypeScript <small>automation languages</small></li>
+      <li>Postman <small>API testing</small></li>
+      <li>Oracle · SQL Server <small>data validation</small></li>
+      <li>Azure DevOps <small>CI/CD pipelines</small></li>
+      <li>GitHub Actions <small>CI</small></li>
+      <li>Git <small>PR, rebase, merge checks</small></li>
+      <li>Jira · Zephyr <small>defects and tests</small></li>
+      <li>Asana · Trello <small>planning</small></li>
+      <li>Copilot · Claude · ChatGPT · RAIA <small>AI-assisted testing</small></li>
+      <li>Cypress · JMeter <small>familiar</small></li>
+    </ul>
+    <p class="note" style="margin-top:14px">Functional · Regression · Smoke · Sanity · Integration · UAT · Cross-Browser · Responsive · Usability · Shift-Left Testing · Agile/Scrum · Requirement &amp; Impact Analysis · Defect Lifecycle Management</p>
+  </div></section>
+
+  <section class="stop" id="edu"><span class="dot" aria-hidden="true"></span><div>
+    <p class="kicker">Station 6</p>
+    <h2>Credentials</h2>
+    <div class="grid">
+      <a class="card" href="https://scr.istqb.org/?number=26-CT-GenAI-6015-PK" target="_blank" rel="noopener">
+        <div>
+          <h3><span class="chip" style="background:var(--amber)"></span>ISTQB CT-GenAI</h3>
+          <p>Certified Tester — Generative AI in Testing · Issued Jun 2026 · ID: 26-CT-GenAI-6015-PK</p>
+        </div>
+        <span class="plink">Verify on ISTQB SCR ↗</span>
+      </a>
+      <a class="card" href="https://scr.istqb.org/?name=Zain+Abideen&amp;number=25-CTAL-0033-PK" target="_blank" rel="noopener">
+        <div>
+          <h3><span class="chip" style="background:var(--blue)"></span>ISTQB CTAL-TA</h3>
+          <p>Certified Tester Advanced Level — Test Analyst · Issued Nov 2025 · ID: 25-CTAL-0033-PK</p>
+        </div>
+        <span class="plink">Verify on ISTQB SCR ↗</span>
+      </a>
+      <a class="card" href="https://scr.istqb.org/?name=Zain+Ul+Abideen&amp;number=24-CTFL4-1418-PK" target="_blank" rel="noopener">
+        <div>
+          <h3><span class="chip" style="background:var(--green)"></span>ISTQB CTFL</h3>
+          <p>Certified Tester Foundation Level · Issued Sep 2024 · ID: 24-CTFL4-1418-PK</p>
+        </div>
+        <span class="plink">Verify on ISTQB SCR ↗</span>
+      </a>
+      <a class="card" href="https://testautomationu.applitools.com/certificate/?id=3d3b3286" target="_blank" rel="noopener">
+        <div>
+          <h3><span class="chip" style="background:var(--red)"></span>API Testing with Postman</h3>
+          <p>TestAutomationU · Credential ID: 3d3b3286</p>
+        </div>
+        <span class="plink">View certificate ↗</span>
+      </a>
+      <article class="card">
+        <div>
+          <h3>BS (Hons) Information Technology</h3>
+          <p>University of the Punjab, Lahore · 2015 – 2020 · CGPA 3.21 / 4.00</p>
+        </div>
+      </article>
+    </div>
+  </div></section>
+
+</div></div>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Hiring for a QA role?</h2>
+  <p>ISTQB-certified QA Engineer (CT-GenAI, CTAL-TA, CTFL) ready to contribute across FinTech, regulated banking, energy, e-commerce and AI-enabled products — combining manual depth, BDD &amp; Playwright automation, SQL/API validation and AI-assisted testing.</p>
+  <div class="cta">
+    <a class="btn pri" href="mailto:zainm1507@gmail.com">Say hello</a>
+    <a class="btn" href="Zain_Ul_Abideen_CV.pdf" download="Zain_Ul_Abideen_CV.pdf">Download CV ↓</a>
+    <button class="btn" type="button" id="copy2">Copy email</button>
+    <a class="btn" href="https://linkedin.com/in/zainabideen97" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a class="btn" href="https://github.com/Zainulabideen699" target="_blank" rel="noopener">GitHub ↗</a>
+    <span class="mail">zainm1507@gmail.com · +92 309 4499262</span>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Zain Ul Abideen · Lahore, Pakistan</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+{
+  const email='zainm1507@gmail.com';
+  const toast=document.getElementById('toast');
+  const root=document.documentElement;
+  const toggle=document.getElementById('theme-toggle');
+  let t;
+  const say=m=>{toast.textContent=m;toast.classList.add('show');clearTimeout(t);t=setTimeout(()=>toast.classList.remove('show'),1800)};
+  const copy=async()=>{try{await navigator.clipboard.writeText(email);say('Email copied')}catch(e){say(email)}};
+  for(const id of ['copy','copy2']){const b=document.getElementById(id);if(b)b.addEventListener('click',copy)}
+  const currentTheme=()=>root.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+  const syncToggle=()=>{if(!toggle)return;const dark=currentTheme()==='dark';toggle.textContent=dark?'☀':'☾';toggle.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme')};
+  try{const saved=localStorage.getItem('theme');if(saved==='light'||saved==='dark')root.dataset.theme=saved}catch(e){}
+  syncToggle();
+  if(toggle)toggle.addEventListener('click',()=>{
+    const next=currentTheme()==='dark'?'light':'dark';
+    root.dataset.theme=next;
+    try{localStorage.setItem('theme',next)}catch(e){}
+    syncToggle();
+    say(next==='dark'?'Dark theme':'Light theme');
+  });
+}
+</script>
+</body>
+</html>
